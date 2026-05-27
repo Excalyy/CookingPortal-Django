@@ -1,0 +1,12 @@
+<div class="card" style="width: 18rem;">
+    {% if ext.photo %}
+        <img src="{{ext.photo.url}}" class="card-img-top" style="height: 200px; object-fit: cover; width: 100%;" alt="">
+    {% else %}
+        <img src="https://cool.klev.club/uploads/posts/2025-05/785/skoro_budu_2_490befdf.jpg" class="card-img-top" style="height: 200px; object-fit: cover; width: 100%;" alt="">
+    {% endif %}
+    <div class="card-body">
+        <h5 class="card-title">{{ext.title}}</h5>
+        
+        <a href="{{ext.get_absolute_url}}" class="btn btn-primary">Количество просмотров: {{ext.watched}}</a>
+    </div>
+</div>
